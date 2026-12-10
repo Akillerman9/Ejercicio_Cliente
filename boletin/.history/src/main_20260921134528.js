@@ -1,0 +1,9 @@
+import './style.css'
+import heroImg from './assets/hero.png'
+import javascriptLogo from './assets/javascript.svg'
+import viteLogo from './assets/vite.svg'
+import { setupCounter } from './counter.js'
+
+document.querySelector('#app').innerHTML = `<h1>Hello world`
+
+setupCounter(document.querySelector('#counter'))

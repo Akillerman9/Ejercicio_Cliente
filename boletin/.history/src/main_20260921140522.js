@@ -1,0 +1,46 @@
+import './style.css'
+
+const nombreBruto = ' ane ';
+const apellidoBruto = ' Garcia ';
+let apodo;
+const asistenciaTexto = '82';
+// DWEC
+const dwecExamen = '7.5';
+const dwecPracticas = '8';
+const dwecActitud = '9';
+
+// Frameworks
+const frameworksExamen = '4';
+const frameworksPracticas = '6.5';
+const frameworksActitud = '' // no tiene nota de actitud
+
+// Bases de datos
+const bbddExamen = '9';
+const bbddPracticas = '5';
+const bbddActitud = 'no presentado' // texto que no es un número
+
+function limpiarTexto(texto) {
+  let trimeado = texto.trim();
+  return trimeado.charAt(0).toUpperCase()
+         + trimeado.slice(1).toLowwerCase()
+
+}
+
+console.log(limpiarTexto(nombreBruto));
+console.log(limpiarTexto(apellidoBruto));
+
+document.querySelector('#app').innerHTML = `
+  <header>...</header>
+  <hr>
+
+  <section class="ficha">...</section>
+
+  <hr>
+
+  <hr>
+
+  <section class="resumen">...</section>
+
+  <footer>...</footer>
+`;
+
