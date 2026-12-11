@@ -1,0 +1,1 @@
+array.find((a) => a.profesor.nombre == "Garazi");
