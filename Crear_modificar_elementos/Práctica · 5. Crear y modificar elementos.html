@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<!-- saved from url=(0075)https://ggartzia.github.io/DOM-element-search/practica/crear-modificar.html -->
+<html lang="es" data-darkreader-mode="dynamic" data-darkreader-scheme="dark" data-darkreader-proxy-injected="true"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><style class="darkreader darkreader--root-vars" media="screen"></style><style class="darkreader darkreader--variables" media="screen">:root {
+   --darkreader-neutral-background: var(--darkreader-background-ffffff, #181a1b);
+   --darkreader-neutral-text: var(--darkreader-text-000000, #e8e6e3);
+   --darkreader-selection-background: var(--darkreader-background-0060d4, #004daa);
+   --darkreader-selection-text: var(--darkreader-text-ffffff, #e8e6e3);
+}</style><style class="darkreader darkreader--inline" media="screen">[data-darkreader-inline-bgcolor] {
+  background-color: var(--darkreader-inline-bgcolor) !important;
+}
+[data-darkreader-inline-bgimage] {
+  background-image: var(--darkreader-inline-bgimage) !important;
+}
+[data-darkreader-inline-border] {
+  border-color: var(--darkreader-inline-border) !important;
+}
+[data-darkreader-inline-border-bottom] {
+  border-bottom-color: var(--darkreader-inline-border-bottom) !important;
+}
+[data-darkreader-inline-border-left] {
+  border-left-color: var(--darkreader-inline-border-left) !important;
+}
+[data-darkreader-inline-border-right] {
+  border-right-color: var(--darkreader-inline-border-right) !important;
+}
+[data-darkreader-inline-border-top] {
+  border-top-color: var(--darkreader-inline-border-top) !important;
+}
+[data-darkreader-inline-boxshadow] {
+  box-shadow: var(--darkreader-inline-boxshadow) !important;
+}
+[data-darkreader-inline-color] {
+  color: var(--darkreader-inline-color) !important;
+}
+[data-darkreader-inline-fill] {
+  fill: var(--darkreader-inline-fill) !important;
+}
+[data-darkreader-inline-stroke] {
+  stroke: var(--darkreader-inline-stroke) !important;
+}
+[data-darkreader-inline-outline] {
+  outline-color: var(--darkreader-inline-outline) !important;
+}
+[data-darkreader-inline-stopcolor] {
+  stop-color: var(--darkreader-inline-stopcolor) !important;
+}
+[data-darkreader-inline-bg] {
+  background: var(--darkreader-inline-bg) !important;
+}
+[data-darkreader-inline-border-short] {
+  border: var(--darkreader-inline-border-short) !important;
+}
+[data-darkreader-inline-border-bottom-short] {
+  border-bottom: var(--darkreader-inline-border-bottom-short) !important;
+}
+[data-darkreader-inline-border-left-short] {
+  border-left: var(--darkreader-inline-border-left-short) !important;
+}
+[data-darkreader-inline-border-right-short] {
+  border-right: var(--darkreader-inline-border-right-short) !important;
+}
+[data-darkreader-inline-border-top-short] {
+  border-top: var(--darkreader-inline-border-top-short) !important;
+}
+[data-darkreader-inline-invert] {
+    filter: invert(100%) hue-rotate(180deg);
+}</style><style class="darkreader darkreader--invert" media="screen">c-wiz div > svg > circle, .jfk-bubble.gtx-bubble, .captcheck_answer_label > input + img, span#closed_text > img[src^="https://www.gstatic.com/images/branding/googlelogo"], span[data-href^="https://www.hcaptcha.com/"] > #icon, img.Wirisformula, a[data-testid="headerMediumLogo"]>svg, .d2l-navigation-link-image-container, .d2l-iframe-loading-container, div.mc-ip-hide[style*="background: rgb(255, 255, 255) !important"], [style*="color: rgb(0, 0, 1) !important;"] {
+    filter: invert(100%) hue-rotate(180deg) contrast(90%) !important;
+}</style><style class="darkreader darkreader--text" media="screen"></style><style class="darkreader darkreader--user-agent" media="screen">@layer darkreader {
+html {
+    background-color: var(--darkreader-background-ffffff, #181a1b) !important;
+}
+html {
+    color-scheme: dark !important;
+}
+iframe {
+    color-scheme: dark !important;
+}
+html, body {
+    background-color: var(--darkreader-background-ffffff, #181a1b);
+}
+html, body {
+    border-color: var(--darkreader-border-4c4c4c, #736b5e);
+    color: var(--darkreader-text-000000, #e8e6e3);
+}
+a {
+    color: var(--darkreader-text-0040ff, #3391ff);
+}
+table {
+    border-color: var(--darkreader-border-808080, #545b5e);
+}
+mark {
+    color: var(--darkreader-text-000000, #e8e6e3);
+}
+::placeholder {
+    color: var(--darkreader-text-a9a9a9, #b2aba1);
+}
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+    background-color: var(--darkreader-background-faffbd, #404400) !important;
+    color: var(--darkreader-text-000000, #e8e6e3) !important;
+}
+::selection {
+    background-color: var(--darkreader-background-0060d4, #004daa) !important;
+    color: var(--darkreader-text-ffffff, #e8e6e3) !important;
+}
+::-moz-selection {
+    background-color: var(--darkreader-background-0060d4, #004daa) !important;
+    color: var(--darkreader-text-ffffff, #e8e6e3) !important;
+}
+}</style><style class="darkreader darkreader--fallback" media="screen"></style><style class="darkreader darkreader-layers" media="screen">@layer darkreader</style>
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Práctica · 5. Crear y modificar elementos</title>
+	<style>
+		body { font-family: system-ui, sans-serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+		.anuncios { list-style: none; padding: 0; display: grid; gap: .5rem; }
+		.anuncio { border: 1px solid #ccc; padding: .5rem .8rem; }
+		.anuncio h3 { margin: 0; font-size: 1rem; }
+		.anuncio p { margin: .2rem 0 0; color: #555; }
+		.urgente { border-left: 4px solid #111; }
+		.oculto { display: none; }
+		table { border-collapse: collapse; margin-top: 1rem; }
+		th, td { border: 1px solid #ccc; padding: .3rem .6rem; text-align: left; }
+		caption { text-align: left; font-weight: bold; }
+		form { margin-top: 1rem; }
+		form input { width: 100%; padding: .4rem; font-family: monospace; }
+		.comentarios { margin-top: 1rem; padding: .5rem .8rem; border: 1px solid #ccc; }
+		.comentarios p { margin: .4rem 0 0; padding-top: .4rem; border-top: 1px solid #eee; }
+		/* Lo usa la función marcar() */
+		.marcado { outline: 3px solid #ffe600; background: #fff7b0; }
+	</style><style class="darkreader darkreader--sync" media="screen"></style>
+<meta name="darkreader" content="d31d37de37484c81af06a31522c0c353"><style class="darkreader darkreader--override" media="screen">c-wiz div {
+    --action-items-action-item-background-color: var(--darkreader-neutral-background) !important;
+}
+.jfk-bubble.gtx-bubble {
+    background-color: white !important;
+}
+.vimvixen-hint {
+    background-color: var(--darkreader-background-ffd76e, #684b00) !important;
+    border-color: var(--darkreader-background-c59d00, #9e7e00) !important;
+    color: var(--darkreader-text-302505, #d7d4cf) !important;
+}
+#vimvixen-console-frame {
+    color-scheme: light !important;
+}
+::placeholder {
+    opacity: 0.5 !important;
+}
+#edge-translate-panel-body,
+.MuiTypography-body1,
+.nfe-quote-text {
+    color: var(--darkreader-neutral-text) !important;
+}
+gr-main-header {
+    background-color: var(--darkreader-background-add8e6, #1b4958) !important;
+}
+.tou-z65h9k,
+.tou-mignzq,
+.tou-1b6i2ox,
+.tou-lnqlqk {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.tou-75mvi {
+    background-color: var(--darkreader-background-cfecf5, #0f3a47) !important;
+}
+.tou-ta9e87,
+.tou-1w3fhi0,
+.tou-1b8t2us,
+.tou-py7lfi,
+.tou-1lpmd9d,
+.tou-1frrtv8,
+.tou-17ezmgn {
+    background-color: var(--darkreader-background-f5f5f5, #1e2021) !important;
+}
+.tou-uknfeu {
+    background-color: var(--darkreader-background-faedda, #432c09) !important;
+}
+.tou-6i3zyv {
+    background-color: var(--darkreader-background-85c3d8, #245d70) !important;
+}
+div.mermaid-viewer-control-panel .btn {
+    background-color: var(--darkreader-neutral-background);
+    fill: var(--darkreader-neutral-text);
+}
+svg g rect.er {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.entityBox {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.attributeBoxOdd {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.er.attributeBoxEven {
+    fill: var(--darkreader-selection-background);
+    fill-opacity: 0.8 !important;
+}
+svg rect.er.relationshipLabelBox {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g g.nodes rect,
+svg g g.nodes polygon {
+    fill: var(--darkreader-neutral-background) !important;
+}
+svg g rect.task {
+    fill: var(--darkreader-selection-background) !important;
+}
+svg line.messageLine0,
+svg line.messageLine1 {
+    stroke: var(--darkreader-neutral-text) !important;
+}
+div.mermaid .actor {
+    fill: var(--darkreader-neutral-background) !important;
+}
+mitid-authenticators-code-app > .code-app-container {
+    background-color: white !important;
+    padding-top: 1rem;
+}
+iframe#unpaywall[src$="unpaywall.html"] {
+    color-scheme: light !important;
+}
+select {
+    --darkreader-bg--form-control-background-color: rgba(22, 22, 22, 0) !important;
+}
+body#tumblr {
+    --darkreader-bg--secondary-accent: 31, 32, 34 !important;
+    --darkreader-bg--white: 23, 23, 23 !important;
+    --darkreader-text--black: 228, 224, 218 !important;
+}
+:host {
+    --d2l-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-button-icon-background-color-hover: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-color-ferrite: var(--darkreader-neutral-text) !important;
+    --d2l-color-sylvite: var(--darkreader-bg--d2l-color-sylvite) !important;
+    --d2l-dropdown-background-color: var(--darkreader-neutral-background) !important;
+    --d2l-dropdown-border-color: var(--darkreader-border--d2l-color-mica) !important;
+    --d2l-input-backgroud-color: var(--darkreader-neutral-background) !important;
+    --d2l-menu-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+    --d2l-tooltip-background-color: var(--darkreader-neutral-background) !important;
+    --d2l-tooltip-border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+:host([_floating]) .d2l-floating-buttons-container {
+    background-color: var(--darkreader-neutral-background) !important;
+    border-top-color: var(--darkreader-border--d2l-color-mica) !important;
+    opacity: 0.88 !important;
+}
+d2l-card {
+    background: var(--darkreader-neutral-background) !important;
+    border-color: var(--darkreader-border--d2l-color-gypsum) !important;
+}
+d2l-dropdown-content > div,
+d2l-menu-item {
+    background-color: var(--darkreader-neutral-background) !important;
+    border-radius: 10px !important;
+}
+d2l-empty-state-simple {
+    border-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-button-filter > ul > li > a.vui-button {
+    border-color: var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-label-text:has(.d2l-button-subtle-content):hover,
+.d2l-label-text:has(.d2l-button-subtle-content):focus,
+.d2l-label-text:has(.d2l-button-subtle-content):active {
+    background-color: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-navigation-centerer {
+    color: inherit !important;
+}
+.d2l-tabs-layout {
+    border-color: var(--darkreader-border--d2l-color-gypsum) !important;
+}
+.d2l-input,
+.d2l-calendar-date,
+.d2l-htmleditor-container {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.d2l-collapsible-panel {
+    border: 1px solid var(--darkreader-border--d2l-color-mica) !important;
+    border-radius: 0.4rem !important;
+}
+.d2l-collapsible-panel-divider {
+    border-bottom: 1px solid var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-w2d-flex {
+    border-bottom: 2px solid var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-collapsible-panel scrolled,
+.d2l-collapsible-panel-header,
+.d2l-w2d-collection-fixed {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+.d2l-loading-spinner-bg {
+    fill: var(--darkreader-bg--d2l-color-gypsum) !important;
+}
+.d2l-loading-spinner-bg-stroke {
+    stroke: var(--darkreader-border--d2l-color-mica) !important;
+}
+.d2l-loading-spinner-wrapper svg path,
+.d2l-loading-spinner-wrapper svg circle {
+    fill: var(--darkreader-neutral-background) !important;
+}
+.d2l-twopanelselector-side.d2l-twopanelselector-side-sep {
+    background: var(--darkreader-bg--d2l-color-mica) !important;
+}
+.d2l-le-TreeAccordionItem-anchor::before {
+    background: var(--darkreader-bg--d2l-color-corundum) !important;
+}
+table[class|="moz-header"] {
+    background: none;
+}
+*[style*="color: rgba(0,0,0,"]:not([style*="color: rgba(0,0,0,0)"]),
+*[style*="color: rgba(0, 0, 0,"]:not([style*="color: rgba(0, 0, 0, 0)"]),
+*[style*="color:#000"]:not(.cell-input > span),
+*[style*="color:black"]:not(.cell-input > span),
+*[style*="color:#282828"]:not(.cell-input > span),
+*[style*="color:#444"]:not(.cell-input > span),
+*[style*="color: #222222"]:not(.cell-input > span) {
+    color: var(--darkreader-neutral-text) !important;
+}
+*[style*="background:#fff"],
+*[style*="background-color:#fff"],
+*[style*="background: #fff"],
+*[style*="background: rgb(255, 255, 255)"] {
+    background: var(--darkreader-neutral-background) !important;
+}
+*[bgcolor="#F5F5F5"],
+*[style*="background-color: #F5F5F5"] {
+    background: var(--darkreader-background-f5f5f5, #1e2021) !important;
+}
+*[style*="background: #e6e6e6"] {
+    background: var(--darkreader-background-e6e6e6, #26292b) !important;
+}
+body[style*="background: rgb(255, 255, 255) !important"] *:not(a),
+.body[style*="background-color: rgb(254, 254, 254) !important"] *:not(a) {
+    background-color: var(--darkreader-neutral-background) !important;
+}
+div[style*="www.gstatic.com/android/"] {
+    background: none !important;
+}
+*[style*="background:#f9f9f9"] {
+    background: var(--darkreader-background-f9f9f9, #1b1e1f) !important;
+}
+body.mediawiki.skin-vector #mw-page-base {
+    background-image: none !important;
+}
+.overflow-hidden .spinning-bg,
+.overflow-hidden .solid-bg {
+    background: transparent !important;
+}
+*[style*="color: rgb(0,0,0) !imoprtant"][style*="--darkreader-inline-color"],
+*[style*="color: rgb(0, 0, 0) !important"][style*="--darkreader-inline-color"] {
+    -webkit-text-fill-color: var(--darkreader-inline-color) !important;
+}
+[class*="v-col--cols"] {
+    --v-col-is-grow:  !important;
+}
+.border-b {
+    border-bottom-style: var(--tw-border-style) !important;
+}
+td[background="https://services.google.com/fh/files/emails/bg_grey.png"] {
+    background-image: none !important;
+}
+embed[type="application/pdf"][src="about:blank"] { filter: invert(100%) contrast(90%); }</style></head>
+<body>
+
+	<section id="tablon" class="tablon">
+		<h2>Tablón de anuncios</h2>
+
+		<ul class="anuncios">
+			<li class="anuncio urgente" data-cat="evento">
+				<h3>Charla de ciberseguridad</h3>
+				<p>Jueves a las 10:00 en el salón de actos.</p>
+			</li>
+			<li class="anuncio" data-cat="venta">
+				<h3>Vendo portátil</h3>
+				<p>16 GB de RAM, poco uso.<span class="oculto"> Precio: 300 €.</span></p>
+			</li>
+			<li class="anuncio" data-cat="aviso">
+				<h3>Cambio de horario</h3>
+				<p>El lunes la tutoría pasa a las 12:00.</p>
+			</li>
+			<li class="anuncio" data-cat="venta">
+				<h3>Libros de 1º</h3>
+				<p>Lote completo a mitad de precio.</p>
+			</li>
+		</ul>
+
+		<table class="examenes">
+			<caption>Próximos exámenes</caption>
+			<thead>
+				<tr><th>Módulo</th><th>Fecha</th></tr>
+			</thead>
+			<tbody>
+				<tr><td>Cliente</td><td>15/12</td></tr>
+				<tr><td>Despliegue</td><td>18/12</td></tr>
+			</tbody>
+		</table>
+
+		<!-- Comentario «peligroso» para el ejercicio 13 -->
+		<form name="comentario">
+			<label>Comentario de un alumno:
+				<input name="texto" value="&lt;img src=&quot;x&quot; onerror=&quot;alert('XSS')&quot;&gt;">
+			</label>
+		</form>
+
+		<div class="comentarios" id="comentarios">
+			<b>Comentarios</b>
+		</div>
+	</section>
+
+	<script>
+		// Función de ayuda: resalta en amarillo un elemento o una colección.
+		// Uso: marcar(elemento)  ·  marcar(coleccion)  ·  marcar(null) avisa por consola
+		function marcar(x) {
+			if (!x) { console.warn("marcar(): no hay nada que marcar (" + x + ")"); return; }
+			const lista = x instanceof Element ? [x] : [...x];
+			lista.forEach(el => el.classList.add("marcado"));
+			console.log("Marcados:", lista.length);
+		}
+
+		// Consejo: recarga la página entre ejercicio y ejercicio para empezar
+		// siempre desde el tablón original.
+
+		// ============ BÁSICO ============
+		// 1. Cambia el título del tablón por "Tablón de 2º DAW" usando textContent.
+		document.querySelector('#tablon h2').textContent = 'Tablón de 2º DAW';
+
+		// 2. Muestra por consola el innerHTML y el outerHTML del primer anuncio.
+		//    ¿Qué diferencia hay?
+		const primerAnuncio = document.querySelector('.anuncio');
+		console.log('innerHTML:', primerAnuncio.innerHTML);
+		console.log('outerHTML:', primerAnuncio.outerHTML);
+
+		// 3. Compara textContent e innerText del párrafo del anuncio "Vendo portátil".
+		//    ¿Por qué no coinciden?
+		const parrafoVenta = document.querySelector('[data-cat="venta"] p');
+		console.log('textContent:', parrafoVenta.textContent);
+		console.log('innerText:', parrafoVenta.innerText);
+
+		// 4. Asigna "<em>Importante</em>" al primer <h3>: primero con textContent
+		//    y después con innerHTML. Explica qué ves en cada caso.
+		const primerH3 = document.querySelector('.anuncio h3');
+		primerH3.textContent = '<em>Importante</em>'; // Se ve el texto literal con las etiquetas
+		primerH3.innerHTML = '<em>Importante</em>';   // Se ve la palabra "Importante" en cursiva
+
+		// 5. Crea con createElement un <p class="pie"> con el texto
+		//    "Última actualización: hoy" y añádelo al final del tablón.
+		const pie = document.createElement('p');
+		pie.className = 'pie';
+		pie.textContent = 'Última actualización: hoy';
+		document.getElementById('tablon').appendChild(pie);
+
+		// ============ APLICACIÓN ============
+		// 6. Elimina el anuncio "Cambio de horario" buscándolo por el texto
+		//    de su título (no por su categoría).
+		const anuncios = document.querySelectorAll('.anuncio');
+		anuncios.forEach(anuncio => {
+			if (anuncio.querySelector('h3').textContent === 'Cambio de horario') {
+				anuncio.remove();
+			}
+		});
+
+		// 7. Con insertAdjacentHTML, inserta <p>¡Nuevo!</p> en las cuatro posiciones
+		//    alrededor del segundo anuncio (recarga entre una y otra).
+		//    Dibuja en el cuaderno dónde queda cada uno.
+		const segundoAnuncio = document.querySelectorAll('.anuncio')[1];
+		segundoAnuncio.insertAdjacentHTML('beforebegin', '<p>¡Nuevo! (beforebegin)</p>');
+		segundoAnuncio.insertAdjacentHTML('afterbegin', '<p>¡Nuevo! (afterbegin)</p>');
+		segundoAnuncio.insertAdjacentHTML('beforeend', '<p>¡Nuevo! (beforeend)</p>');
+		segundoAnuncio.insertAdjacentHTML('afterend', '<p>¡Nuevo! (afterend)</p>');
+
+		// 8. Clona el primer anuncio con cloneNode(true), cambia el título del clon
+		//    y colócalo justo después del original con after().
+		//    Prueba después con cloneNode(false): ¿qué pasa?
+		const primerAnuncioClone = document.querySelector('.anuncio').cloneNode(true);
+		primerAnuncioClone.querySelector('h3').textContent = 'Clon Completo';
+		document.querySelector('.anuncio').after(primerAnuncioClone);
+		
+		// const primerAnuncioShallow = document.querySelector('.anuncio').cloneNode(false);
+		// primerAnuncioShallow.querySelector('h3').textContent = 'Clon Vacío'; // Error porque no tiene hijos
+		// document.querySelector('.anuncio').after(primerAnuncioShallow);
+
+		// 9. Vacía el tbody de la tabla con replaceChildren(). Después, con una sola
+		//    llamada a replaceChildren, ponle dos filas nuevas creadas con createElement.
+		const tbody = document.querySelector('.examenes tbody');
+		tbody.replaceChildren();
+		
+		const fila1 = document.createElement('tr');
+		fila1.innerHTML = '<td>Nuevo Módulo 1</td><td>20/12</td>';
+		const fila2 = document.createElement('tr');
+		fila2.innerHTML = '<td>Nuevo Módulo 2</td><td>22/12</td>';
+		tbody.replaceChildren(fila1, fila2);
+
+		// 10. Añade el texto " (vendido)" al final del párrafo de cada anuncio
+		//     de venta, usando append (sin innerHTML).
+		const anunciosVenta = document.querySelectorAll('[data-cat="venta"] p');
+		anunciosVenta.forEach(p => {
+			p.append(' (vendido)');
+		});
+
+		// ============ RETO ============
+		// 11. Escribe crearAnuncio({ titulo, texto, categoria }), que devuelva un <li>
+		//     completo sin usar innerHTML. Úsala para añadir dos anuncios al principio
+		//     de la lista en una sola llamada.
+		function crearAnuncio({ titulo, texto, categoria }) {
+			const li = document.createElement('li');
+			li.className = 'anuncio';
+			li.dataset.cat = categoria;
+			
+			const h3 = document.createElement('h3');
+			h3.textContent = titulo;
+			
+			const p = document.createElement('p');
+			p.textContent = texto;
+			
+			li.appendChild(h3);
+			li.appendChild(p);
+			return li;
+		}
+
+		const nuevo1 = crearAnuncio({ titulo: 'Anuncio 1', texto: 'Texto 1', categoria: 'aviso' });
+		const nuevo2 = crearAnuncio({ titulo: 'Anuncio 2', texto: 'Texto 2', categoria: 'evento' });
+		document.querySelector('.anuncios').prepend(nuevo1, nuevo2);
+
+		// 12. Reescribe este código antiguo con los métodos modernos:
+		//     const ul = document.querySelector(".anuncios");
+		//     const li = document.createElement("li");
+		//     li.appendChild(document.createTextNode("Hola"));
+		//     ul.insertBefore(li, ul.firstChild);
+		//     ul.removeChild(ul.lastElementChild);
+		const ul = document.querySelector(".anuncios");
+		const liModerno = document.createElement("li");
+		liModerno.textContent = "Hola";
+		ul.prepend(liModerno);
+		ul.lastElementChild.remove();
+
+		// 13. El formulario "comentario" trae un texto peligroso. Léelo y publícalo
+		//     en #comentarios primero con innerHTML y después de forma segura.
+		//     Explica qué ha pasado.
+		const inputPeligroso = document.querySelector('input[name="texto"]').value;
+		const divComentarios = document.getElementById('comentarios');
+		
+		// Peligroso: Ejecuta el script XSS
+		// divComentarios.innerHTML += `<p>${inputPeligroso}</p>`;
+		
+		// Seguro: Muestra el texto literal sin ejecutarlo
+		const pSeguro = document.createElement('p');
+		pSeguro.textContent = inputPeligroso;
+		divComentarios.appendChild(pSeguro);
+
+		// 14. Ordena los anuncios alfabéticamente por título sin crear ningún nodo
+		//     nuevo. ¿Por qué no se duplican?
+		const listaAnuncios = Array.from(document.querySelectorAll('.anuncio'));
+		listaAnuncios.sort((a, b) => {
+			const tituloA = a.querySelector('h3').textContent;
+			const tituloB = b.querySelector('h3').textContent;
+			return tituloA.localeCompare(tituloB);
+		});
+		
+		const ulOrdenada = document.querySelector('.anuncios');
+		ulOrdenada.append(...listaAnuncios);
+		// No se duplican porque append mueve los nodos existentes en lugar de copiarlos.
+
+		// 15. Escribe numerar(ul): pone delante de cada título un <span class="num">
+		//     con su número ("1. ", "2. "...). Si se llama otra vez (por ejemplo,
+		//     después de borrar un anuncio), debe renumerar sin duplicar los números.
+		function numerar(ul) {
+			const items = ul.querySelectorAll('.anuncio');
+			items.forEach((item, index) => {
+				let spanNum = item.querySelector('.num');
+				if (!spanNum) {
+					spanNum = document.createElement('span');
+					spanNum.className = 'num';
+					item.querySelector('h3').prepend(spanNum);
+				}
+				spanNum.textContent = `${index + 1}. `;
+			});
+		}
+		
+		numerar(document.querySelector('.anuncios'));
+
+	</script>
+
+
+</body></html>
